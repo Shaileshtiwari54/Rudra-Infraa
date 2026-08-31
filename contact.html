@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Rudra Infraa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="logo.png" type="image/png">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="index.html"><img src="logo.png" alt="Rudra Infraa" class="brand-logo"></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="nav-cta">Get a Quote</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+
+<main>
+  <div class="page-header">
+    <div class="container">
+      <span class="eyebrow" style="color:var(--orange)">CONTACT</span>
+      <h1>Get a quote for your package</h1>
+      <p>Share project details. We’ll open WhatsApp with your enquiry ready to send.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h3>Let’s talk about your project</h3>
+        <p>Highway stretch, civil BOQ, girder casting quantity or stressing schedule — send what you have.</p>
+        <div class="info-list">
+          <div>
+            <div>
+              <strong>Services</strong>
+              Highway · Civil · Girder Casting · Stressing
+            </div>
+          </div>
+          <div>
+            <div>
+              <strong>Response</strong>
+              We aim to respond within one business day
+            </div>
+          </div>
+          <div>
+            <div>
+              <strong>Best to share</strong>
+              Location, drawings / BOQ summary, timeline
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form id="quoteForm" class="form">
+        <div class="form-row">
+          <input id="name" required placeholder="Your Name">
+          <input id="company" placeholder="Company / Organisation">
+        </div>
+        <div class="form-row">
+          <input id="mobile" required placeholder="Mobile Number">
+          <input id="email" type="email" placeholder="Email">
+        </div>
+        <select id="service">
+          <option>Highway Construction</option>
+          <option>Civil Construction</option>
+          <option>Girder Casting</option>
+          <option>Stressing</option>
+          <option>Multiple / Package</option>
+        </select>
+        <input id="location" placeholder="Project Location (City / State)">
+        <textarea id="message" placeholder="Project details, approximate quantities, timeline..."></textarea>
+        <button class="btn primary full" type="submit">Send Enquiry on WhatsApp →</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="logo.png" alt="Rudra Infraa">
+        <p>Highway · Civil · Girder Casting · Stressing.</p>
+      </div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="services.html">Highway</a></li><li><a href="services.html">Civil</a></li><li><a href="services.html">Girder</a></li><li><a href="services.html">Stressing</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="contact.html">Get a quote</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Rudra Infraa</span>
+      <span>Power in precision</span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
